@@ -11,3 +11,4 @@ local.properties
 google-services.json
 *.apk
 *.aab
+keystore.properties
