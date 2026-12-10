@@ -13,9 +13,9 @@
 
 **Sort the photos and videos on your Android phone into tidy folders, with an Undo for every sort**
 
-<a href="https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk"><img src="docs/download.svg" alt="Download the Android APK" width="222"></a>
+<a href="https://drive.google.com/file/d/1Tda4HchpJK6Khc7b7-ki0NIeDMebbwWk/view"><img src="docs/download.svg" alt="Download the Android APK" width="222"></a>
 
-[⬇️ Download APK](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk) • [📦 All Releases](https://github.com/atanucsejgec/Photo-Sorter-Android/releases) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
+[⬇️ Download APK](https://drive.google.com/file/d/1Tda4HchpJK6Khc7b7-ki0NIeDMebbwWk/view) • [📦 GitHub Release](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
 
 </div>
 
@@ -88,7 +88,7 @@
 
 ## ⬇️ Download & Install
 
-1. On your phone (Android 11 or newer), [download Photo-Sorter.apk](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk)
+1. On your phone (Android 11 or newer), [download Photo Sorter.apk](https://drive.google.com/file/d/1Tda4HchpJK6Khc7b7-ki0NIeDMebbwWk/view)
 2. Open the file and tap **Install**. If Android says it can't install unknown apps, tap **Settings** and allow it for your browser
 3. Open the app and switch on **All files access** when it asks
 
@@ -273,7 +273,7 @@ The app also includes:
 
 ⭐ If you find this app useful, please star the repository! ⭐
 
-[⬇️ Download APK](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk) • [📦 All Releases](https://github.com/atanucsejgec/Photo-Sorter-Android/releases) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
+[⬇️ Download APK](https://drive.google.com/file/d/1Tda4HchpJK6Khc7b7-ki0NIeDMebbwWk/view) • [📦 GitHub Release](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
 
 </div>
 
