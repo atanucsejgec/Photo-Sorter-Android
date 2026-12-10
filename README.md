@@ -4,6 +4,7 @@
 
 <div align="center">
 
+[![Latest release](https://img.shields.io/github/v/release/atanucsejgec/Photo-Sorter-Android?style=for-the-badge&label=Photo%20Sorter&color=22D3EE)](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest)
 ![Android](https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2026.02.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -12,14 +13,35 @@
 
 **Sort the photos and videos on your Android phone into tidy folders, with an Undo for every sort**
 
-<a href="#-get-started"><img src="docs/get-started.svg" alt="Get started: build the app" width="222"></a>
+<a href="https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk"><img src="docs/download.svg" alt="Download the Android APK" width="222"></a>
 
-[🚀 Get Started](#-get-started) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
+[⬇️ Download APK](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk) • [📦 All Releases](https://github.com/atanucsejgec/Photo-Sorter-Android/releases) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
 
 </div>
 
 > [!NOTE]
-> This is an early version (0.1). The sorting rules have 71 automated tests, but the app has had little testing on real phones so far. Try it on a small test folder first.
+> This is an early release. Sorting by date and by type, and Undo, were tried on an Android emulator, and the sorting rules have 71 automated tests. Try it on a small test folder first.
+
+---
+
+## 📱 Screenshots
+
+<div align="center">
+  <table style="width:100%">
+    <tr>
+      <td width="25%" align="center"><img src="docs/screenshots/home.png" width="200" alt="Home screen"/></td>
+      <td width="25%" align="center"><img src="docs/screenshots/summary.png" width="200" alt="Summary before sorting"/></td>
+      <td width="25%" align="center"><img src="docs/screenshots/done.png" width="200" alt="Done screen"/></td>
+      <td width="25%" align="center"><img src="docs/screenshots/history.png" width="200" alt="History after an undo"/></td>
+    </tr>
+    <tr>
+      <td align="center"><b>Pick a way to sort</b></td>
+      <td align="center"><b>See the plan first</b></td>
+      <td align="center"><b>Done, with Undo</b></td>
+      <td align="center"><b>History</b></td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -64,9 +86,15 @@
 
 ---
 
-## 🚀 Get Started
+## ⬇️ Download & Install
 
-There is no ready-made APK yet, so you build the app yourself.
+1. On your phone (Android 11 or newer), [download Photo-Sorter.apk](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk)
+2. Open the file and tap **Install**. If Android says it can't install unknown apps, tap **Settings** and allow it for your browser
+3. Open the app and switch on **All files access** when it asks
+
+---
+
+## 🔨 Build from Source
 
 **You need**
 
@@ -86,7 +114,7 @@ export ANDROID_HOME=~/Android/Sdk    # where your Android SDK is
 ./gradlew :app:installDebug          # install on the connected phone
 ```
 
-On first start, the app asks for **All files access**. Switch it on, then go back to the app.
+If the released app is already on the phone, uninstall it first: the two are signed with different keys.
 
 ---
 
@@ -245,7 +273,7 @@ The app also includes:
 
 ⭐ If you find this app useful, please star the repository! ⭐
 
-[🚀 Get Started](#-get-started) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
+[⬇️ Download APK](https://github.com/atanucsejgec/Photo-Sorter-Android/releases/latest/download/Photo-Sorter.apk) • [📦 All Releases](https://github.com/atanucsejgec/Photo-Sorter-Android/releases) • [🐛 Report Bug](https://github.com/atanucsejgec/Photo-Sorter-Android/issues/new)
 
 </div>
 
