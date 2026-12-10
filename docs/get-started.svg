@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64" role="img" aria-label="Get started with Photo Sorter">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+<style>.a{animation:d 1.8s ease-in-out infinite}@keyframes d{0%,100%{transform:translateX(-1.5px)}50%{transform:translateX(3px)}}@media (prefers-reduced-motion:reduce){.a{animation:none}}text{font-family:'Product Sans','Google Sans',Roboto,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}</style>
+<rect x="1" y="1" width="228" height="62" rx="9" fill="#000" stroke="#a6a6a6" stroke-width="1.2"/>
+<path d="M32 13 L51 32 L32 51 L13 32 Z" fill="url(#g)" stroke="url(#g)" stroke-width="4" stroke-linejoin="round"/>
+<path class="a" d="M25 32h13m-5.500-6 6 6-6 6" fill="none" stroke="#000" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="24" font-size="11.500" letter-spacing=".6">BUILD THE APP</text>
+<text x="65" y="47" font-size="23" font-weight="500" textLength="128" lengthAdjust="spacingAndGlyphs">Get Started</text>
+</svg>
